@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lumio — Smart Desk Lamp</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Lumio</a>
+  <ul class="nav-links">
+    <li><a href="#features">Features</a></li>
+    <li><a href="#specs">Specs</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+  </ul>
+  <a href="#pricing" class="nav-cta">Shop Now</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <p class="hero-tag">New Arrival — 2025</p>
+    <h1 class="hero-title">Light that<br><em>thinks</em><br>with you.</h1>
+    <p class="hero-desc">Lumio is a smart desk lamp engineered for focus. Adaptive colour temperature, gesture control, and whisper-quiet dimming — all in a single, minimal form.</p>
+    <div class="hero-actions">
+      <a href="#pricing" class="btn-primary">Order Yours</a>
+      <a href="#features" class="btn-ghost">See Features</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-glow"></div>
+    <div class="hero-img-wrap">
+      <!-- SVG Lamp illustration -->
+      <svg class="lamp-svg" viewBox="0 0 260 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Base -->
+        <ellipse cx="130" cy="390" rx="70" ry="12" fill="rgba(200,169,110,0.18)"/>
+        <rect x="116" y="340" width="28" height="52" rx="6" fill="#3a3936"/>
+        <!-- Arm joint -->
+        <circle cx="130" cy="340" r="10" fill="#4a4845"/>
+        <!-- Lower arm -->
+        <rect x="126" y="210" width="8" height="132" rx="4" fill="#3a3936" transform="rotate(-8 130 340)"/>
+        <!-- Upper arm -->
+        <rect x="126" y="95" width="8" height="118" rx="4" fill="#3a3936" transform="rotate(6 130 210)"/>
+        <!-- Elbow joint -->
+        <circle cx="118" cy="208" r="9" fill="#4a4845"/>
+        <!-- Head joint -->
+        <circle cx="134" cy="97" r="9" fill="#4a4845"/>
+        <!-- Shade body -->
+        <path d="M90 60 Q134 20 178 60 L164 97 Q134 82 104 97 Z" fill="#c8a96e"/>
+        <!-- Shade rim -->
+        <ellipse cx="134" cy="97" rx="30" ry="7" fill="#b8995e"/>
+        <!-- Light glow cone -->
+        <path d="M104 97 Q134 82 164 97 L200 180 Q134 200 68 180 Z" fill="url(#glow)" opacity="0.22"/>
+        <!-- Bulb -->
+        <ellipse cx="134" cy="86" rx="7" ry="9" fill="#fff8e7" opacity="0.9"/>
+        <defs>
+          <radialGradient id="glow" cx="50%" cy="0%" r="80%">
+            <stop offset="0%" stop-color="#fff3b0"/>
+            <stop offset="100%" stop-color="#c8a96e" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <!-- Shine on shade -->
+        <path d="M100 68 Q118 50 138 60" stroke="rgba(255,255,255,0.25)" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="hero-badge">
+      <span>From</span>
+      $149
+      <span>USD</span>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat-item">
+    <div class="stat-num">4,800K</div>
+    <div class="stat-label">Max Lumens</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">50,000</div>
+    <div class="stat-label">Hour Lifespan</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">2700–6500</div>
+    <div class="stat-label">Kelvin Range</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">12W</div>
+    <div class="stat-label">Energy Use</div>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <div class="section-header">
+    <p class="section-tag">Why Lumio</p>
+    <h2 class="section-title">Crafted for the<br><em>way you work</em></h2>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon">◎</div>
+      <div class="feature-name">Adaptive Colour</div>
+      <p class="feature-desc">Automatically shifts from warm 2700K morning light to cool 6500K focus mode as your day progresses — synced with your circadian rhythm.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">✦</div>
+      <div class="feature-name">Gesture Control</div>
+      <p class="feature-desc">Wave to turn on. Swipe left or right to dim. An infrared sensor beneath the shade reads your hand — no fumbling for switches.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">⬡</div>
+      <div class="feature-name">App Connected</div>
+      <p class="feature-desc">Schedule scenes, set brightness profiles, and sync with your calendar. Available on iOS and Android via the Lumio companion app.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">◈</div>
+      <div class="feature-name">Flicker-Free LED</div>
+      <p class="feature-desc">Our CRI 95+ LEDs eliminate the imperceptible flicker that causes eye fatigue — critical for long reading and coding sessions.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">⊕</div>
+      <div class="feature-name">USB-C Charging</div>
+      <p class="feature-desc">An integrated 18W fast-charge pad sits flush at the base. Charge your phone, tablet, or earbuds without adding another cable to your desk.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">❋</div>
+      <div class="feature-name">360° Articulation</div>
+      <p class="feature-desc">Three fully adjustable joints and a weighted base keep Lumio exactly where you leave it — no drift, no wobble.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT DETAILS – 3 COLUMN -->
+<section class="details" id="specs">
+  <div class="section-header">
+    <p class="section-tag">Technical Details</p>
+    <h2 class="section-title" style="color:var(--cream)">Everything you<br><em>need to know</em></h2>
+  </div>
+  <div class="details-columns">
+    <div class="detail-col">
+      <div class="detail-col-title">Lighting</div>
+      <ul class="detail-list">
+        <li>Colour Temp <span>2700–6500K</span></li>
+        <li>Max Brightness <span>800 lm</span></li>
+        <li>CRI <span>95+</span></li>
+        <li>LED Lifespan <span>50,000 hrs</span></li>
+        <li>Dimming <span>1–100%</span></li>
+        <li>Flicker <span>None (PWM-free)</span></li>
+      </ul>
+    </div>
+    <div class="detail-col">
+      <div class="detail-col-title">Hardware</div>
+      <ul class="detail-list">
+        <li>Power Input <span>12V DC / 2A</span></li>
+        <li>Charging <span>USB-C 18W PD</span></li>
+        <li>Connectivity <span>Wi-Fi 802.11 b/g/n</span></li>
+        <li>Bluetooth <span>5.0 BLE</span></li>
+        <li>Material <span>Anodised Aluminium</span></li>
+        <li>Weight <span>1.3 kg</span></li>
+      </ul>
+    </div>
+    <div class="detail-col">
+      <div class="detail-col-title">In the Box</div>
+      <ul class="detail-list">
+        <li>Lumio Desk Lamp <span>×1</span></li>
+        <li>Power Adapter <span>×1</span></li>
+        <li>USB-C Cable 1.5m <span>×1</span></li>
+        <li>Quick-Start Guide <span>×1</span></li>
+        <li>Warranty Card <span>×1</span></li>
+        <li>Warranty Period <span>2 Years</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="reviews">
+  <div class="section-header">
+    <p class="section-tag">Customer Reviews</p>
+    <h2 class="section-title">Loved by<br><em>creators everywhere</em></h2>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p class="testimonial-text">The colour temperature scheduling alone is worth every penny. My 6 AM reading sessions feel completely different now — warmer, easier on the eyes.</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">A</div>
+        <div>
+          <div class="author-name">Aisha Patel</div>
+          <div class="author-role">UX Designer, London</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p class="testimonial-text">I've tried four desk lamps this year. Lumio is the only one that doesn't feel like a compromise. The gesture control is genuinely magical after dark.</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">M</div>
+        <div>
+          <div class="author-name">Marco Reyes</div>
+          <div class="author-role">Software Engineer, Berlin</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="stars">★★★★☆</div>
+      <p class="testimonial-text">Beautifully made and incredibly quiet. Setup took under three minutes. The app is clean and the USB-C base has replaced my phone charger entirely.</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">S</div>
+        <div>
+          <div class="author-name">Sara Johansson</div>
+          <div class="author-role">Architect, Stockholm</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="section-header">
+    <p class="section-tag">Pricing</p>
+    <h2 class="section-title">Choose your<br><em>Lumio</em></h2>
+  </div>
+  <div class="pricing-cols">
+    <div class="price-card">
+      <div class="price-tier">Essential</div>
+      <div class="price-amount">$149</div>
+      <div class="price-per">One-time purchase</div>
+      <ul class="price-features">
+        <li>Adaptive colour temperature</li>
+        <li>Touch dimming control</li>
+        <li>USB-C 18W charging base</li>
+        <li>CRI 95+ LED</li>
+        <li>2-year warranty</li>
+      </ul>
+      <a href="#" class="btn-price btn-price-outline">Buy Now</a>
+    </div>
+    <div class="price-card featured">
+      <div class="price-tier">Pro</div>
+      <div class="price-amount" style="color:var(--warm)">$219</div>
+      <div class="price-per" style="color:rgba(247,243,238,.45)">One-time purchase</div>
+      <ul class="price-features">
+        <li>Everything in Essential</li>
+        <li>Gesture control sensor</li>
+        <li>App + scheduling</li>
+        <li>Wi-Fi & Bluetooth 5.0</li>
+        <li>Circadian rhythm sync</li>
+        <li>3-year extended warranty</li>
+      </ul>
+      <a href="#" class="btn-price btn-price-solid">Buy Now — Most Popular</a>
+    </div>
+    <div class="price-card">
+      <div class="price-tier">Studio</div>
+      <div class="price-amount">$349</div>
+      <div class="price-per">Includes 2 lamps</div>
+      <ul class="price-features">
+        <li>Two Lumio Pro lamps</li>
+        <li>Shared scene control</li>
+        <li>Priority app access</li>
+        <li>Dedicated support line</li>
+        <li>5-year warranty</li>
+      </ul>
+      <a href="#" class="btn-price btn-price-outline">Buy Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand">Lumio</div>
+      <p class="footer-tagline">Smart lighting for thoughtful spaces. Designed in Copenhagen, shipped worldwide.</p>
+    </div>
+    <div>
+      <div class="footer-col-title">Product</div>
+      <ul class="footer-links">
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Specifications</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Compare</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Support</div>
+      <ul class="footer-links">
+        <li><a href="#">Setup Guide</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Warranty</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Company</div>
+      <ul class="footer-links">
+        <li><a href="#">About</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Press</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2025 Lumio Ltd. All rights reserved.</span>
+    <span class="footer-copy">Privacy · Terms · Cookies</span>
+  </div>
+</footer>
+
+</body>
+</html>
